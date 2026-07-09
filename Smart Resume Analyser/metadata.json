@@ -1,0 +1,6 @@
+{
+  "name": "Smart Resume Analyzer",
+  "description": "An AI-powered system evaluating resumes for ATS compatibility, structural integrity, skills analysis, and role-specific keywords with smart improvement recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
